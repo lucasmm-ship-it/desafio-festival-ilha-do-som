@@ -1,5 +1,3 @@
-# desafio-festival-ilha-do-som
-Análise de dados de vendas e relatos do Festival Ilha do Som.
 # Desafio 03: O Mistério do Festival Ilha do Som
 
 ## Sobre o projeto
@@ -60,5 +58,6 @@ O cruzamento dos relatos dos participantes com os dados de vendas permitiu ident
 
 ## Arquivos do projeto
 
-- `analise_festival_ilha_do_som.ipynb`: notebook com o processo de análise.
-- `Resumo_festival.csv`: tabela com o resultado final.
+- `analise_festival_ilha_do_som.ipynb`: notebook com o processo completo de análise.
+- `Resumo_festival.csv`: tabela resumo com o resultado final.
+- `dados-festival-ilha-do-som - (1).xlsx`: base de relatos utilizada na análise.
