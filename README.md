@@ -16,11 +16,10 @@ Análise de dados de vendas e relatos dos participantes do **Festival Ilha do So
 ## 2. Ferramenta usada
 
 - **Python** (Pandas, NumPy, Matplotlib, Seaborn e OpenPyXL), executado no Google Colab.
-- O notebook executado com todas as saídas está em [`analise/analise.ipynb`](analise/analise.ipynb) e as dependências em [`analise/requirements.txt`](analise/requirements.txt).
 
 ## 3. Link da planilha do squad
 
-Não utilizamos a planilha modelo do Google Sheets, pois todo o tratamento, cruzamento e geração dos gráficos foram feitos diretamente em **Python**. Os 5 campos consolidados do contrato de saída estão salvos em [`dados/resumo.csv`](dados/resumo.csv) e apresentados na seção **Resumo** abaixo.
+Não utilizamos a planilha modelo do Google Sheets, pois todo o tratamento, cruzamento e geração dos gráficos foram feitos diretamente em **Python**. Os 5 campos consolidados do contrato de saída estão salvos e apresentados na seção **Resumo** abaixo.
 
 ## 4. Como fizemos
 
@@ -31,9 +30,7 @@ Não utilizamos a planilha modelo do Google Sheets, pois todo o tratamento, cruz
 
 ## 5. Mapas de calor
 
-![Mapa de vendas](imagens/mapa_vendas.png)
-
-![Mapa de relatos](imagens/mapa_relatos.png)
+Estão localizados na pasta de imagens.
 
 ## 6. Respostas às 3 perguntas
 
