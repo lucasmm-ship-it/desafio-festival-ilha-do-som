@@ -20,6 +20,7 @@ Análise de dados de vendas e relatos dos participantes do **Festival Ilha do So
 ## 3. Link da planilha do squad
 
 Não utilizamos a planilha modelo do Google Sheets, pois todo o tratamento, cruzamento e geração dos gráficos foram feitos diretamente em **Python**. Os 5 campos consolidados do contrato de saída estão salvos e apresentados na seção **Resumo** abaixo.
+https://docs.google.com/spreadsheets/d/1HpPFrwwT4l7OXCKubgd7Q2CuXqh6bw4ohgXiQdmBfrA/edit?usp=sharing
 
 ## 4. Como fizemos
 
